@@ -56,7 +56,7 @@ Splitting the Power Query steps this way reduced the amount of processing Power 
 
 ### 2. Overall Insights
 
-![Overall Insights](overall_insights.png)
+![Overall Insights](Overall_Insights.png)
 
 **Purpose:** A high-level overview of the inspection data: where inspections happen, how grades are distributed and which inspection types are most common.
 
